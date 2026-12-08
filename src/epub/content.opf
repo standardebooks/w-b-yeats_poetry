@@ -32,9 +32,9 @@
 		<dc:title id="title">Poetry</dc:title>
 		<meta property="file-as" refines="#title">Poetry</meta>
 		<dc:subject id="subject-1">English poetry--Irish authors</dc:subject>
-		<dc:subject id="subject-2">Ireland--Poetry</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85043949</meta>
+		<dc:subject id="subject-2">Ireland--Poetry</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008104925</meta>
 		<meta property="schema:genre">Poetry</meta>
